@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "70143378071",
+    "firebase_url": "https://try1-cc8eb-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "try1-cc8eb",
+    "storage_bucket": "try1-cc8eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70143378071:android:204a252bc1b568179d1fd2",
+        "android_client_info": {
+          "package_name": "com.example.bitirme_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLx1_rm6BiYKph0EmfJP_564wtHhGBcRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
